@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  padding: 0;
+  
+  background-image: url('https://tse3.mm.bing.net/th/id/OIP.K2JBAcsV5qefM1QflYHdcwHaEO?pid=Api&P=0&h=180');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.outerDiv {
+  display: flex;
+  padding: 0;
+  align-items:top;
+  margin: 5px;
+  justify-content:left;
+  height: 100vh;
+  width: 100%;
+}
+.outerDiv ul {
+  list-style: none;
+  padding: 10vw;
+  margin: 0;
+  width: 100%;
+}
+.outerDiv ul li {
+  margin:  0;
+  padding: 0.5rem;
+  position: relative;
+  font-size: larger;
+  font-family:cursive;
+  text-align: left;
+  background-color:black;
+  border-radius: 4px;
+  color:aqua;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  
+  
+}
+
+.outerDiv ul li span {
+  position: absolute;
+  right: 0px;
+  top: 0;
+  padding: 0.5rem;
+  cursor: pointer;
+  color: red;
+}
+
+.completetodo {
+  text-decoration: line-through;
+  color: red !important;
+  background-color: green !important;
+}
+
+
+
